@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Submissions | Task 3</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <h2>Task 3 Project</h2>
+    <ul>
+      <li><a href="index.html">Contact</a></li>
+      <li><a class="active" href="submissions.html">Submissions</a></li>
+    </ul>
+  </nav>
+
+  <!-- Submissions Section -->
+  <section class="container">
+    <div class="table-card">
+      <h1>Form Submissions</h1>
+
+      <!-- ✅ Table Wrapper for Responsiveness -->
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Message</th>
+              <th>Date</th>
+            </tr>
+          </thead>
+          <tbody id="tableBody">
+            <!-- JS inserts data here -->
+          </tbody>
+        </table>
+      </div>
+
+      <p id="noData"></p>
+    </div>
+  </section>
+
+  <!-- JS -->
+  <script src="js/submissions.js"></script>
+</body>
+</html>
